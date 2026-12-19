@@ -15,7 +15,7 @@ Have fun in the AI Age, and try to make it useful more or less.
 <!-- org_stats starts -->
 **Statistics**: 3 featured repositories, 0 total stars, 0.0 average
 
-*Last updated: 2026-12-18 04:50:09*
+*Last updated: 2026-12-19 04:41:02*
 <!-- org_stats ends -->
 
 ## Featured Projects
@@ -23,7 +23,7 @@ Have fun in the AI Age, and try to make it useful more or less.
 <!-- project_list starts -->
 | Name | Description | Latest Release | Stars | Language |
 |------|-------------|----------------|-------|----------|
-| [spark-cli](https://github.com/variableway/spark-cli) | Daily Cli command ideas fired by spark | [v0.3.3](https://github.com/variableway/spark-cli/releases/tag/v0.3.3) | ⭐ 0 | Python |
+| [spark-cli](https://github.com/variableway/spark-cli) | Daily Cli command ideas fired by spark | [v0.3.3](https://github.com/variableway/spark-cli/releases/tag/v0.3.3) | ⭐ 0 | Go |
 | [innate-daily](https://github.com/variableway/innate-daily) | personal github repo dashboard for builing in public,always in working in process | - | ⭐ 0 | TypeScript |
 | [innate-feeds](https://github.com/variableway/innate-feeds) | Github Trending and Starred Repo | - | ⭐ 0 | TypeScript |
 <!-- project_list ends -->
